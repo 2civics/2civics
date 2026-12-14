@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.jpg" alt="Danny Wareham - 2civics // WareSoft Software" width="100%">
+  <img src="banner.png" alt="Danny Wareham - 2civics // WareSoft Software" width="100%">
 </p>
 
 <p align="center">
