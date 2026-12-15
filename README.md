@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="banner.png" alt="Danny Wareham - 2civics // WareSoft Software" width="100%">
+  <a href="https://github.com/2civics?tab=repositories">
+    <img src="banner.png" alt="Danny Wareham - 2civics // WareSoft Software" width="100%">
+  </a>
 </p>
 
 <p align="center">
@@ -9,8 +11,8 @@
   <a href="https://x.com/2civicswaresoft">
     <img src="https://img.shields.io/badge/X_%2F_Twitter-%402civicswaresoft-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter">
   </a>
-  <a href="https://github.com/2civics">
-    <img src="https://img.shields.io/badge/GitHub-2civics-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile">
+  <a href="https://github.com/2civics?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-2civics-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories">
   </a>
 </p>
 
@@ -18,60 +20,61 @@
 
 ### 👨‍💻 About Me
 
-I am a veteran developer and automation builder focused on **Windows PowerShell GUI utilities**, system diagnostics, and network tooling.
+I am a veteran developer and automation builder focused on **Windows PowerShell WPF GUI utilities**, system diagnostics, and network tooling.
 
-* 🛠️ Former founder and developer of **WareSoft Software** (2003–2015), creating well-known Windows optimization utilities.
-* ⚡ Currently developing and maintaining open-source PowerShell GUI utilities, tools, and automation scripts on the PowerShell Gallery under author handle **`waresoft`** and GitHub **`2civics`**.
-* ⚙️ Passionate about creating clean, accessible desktop GUIs that wrap complex system, network, and registry operations.
+* 🛠️ Former founder and developer of **WareSoft Software** (2003–2015), building Windows optimization and system utilities.
+* ⚡ Currently developing and maintaining open-source PowerShell GUI tools and scripts on GitHub under **`2civics`** and on the PowerShell Gallery under **`waresoft`**.
+* ⚙️ Focused on clean, zero-hassle desktop interfaces that wrap complex Windows, registry, and router operations.
 
 ---
 
-### 🚀 Featured PowerShell & Windows Utilities
+### 🚀 PowerShell & Windows Utilities
 
-| Project | Description | Primary Badges |
+| Project | Description | Releases & Packages |
 | :--- | :--- | :--- |
-| 📦 **[PSGallery-Manager](https://github.com/2civics/PSGallery-Manager)** | Complete GUI manager for searching, tracking, and maintaining PowerShell Gallery modules and scripts. | ![PowerShell v7](https://img.shields.io/badge/PowerShell-v7.x-0078D4?style=flat-square) ![GUI](https://img.shields.io/badge/UI-Windows_Forms-0078D4?style=flat-square) |
-| 🛠️ **[Windows-Fix-Studio](https://github.com/2civics/Windows-Fix-Studio)** | Windows Diagnostic and Repair Studio compiling essential system fixes and diagnostic tools in one interface. | ![Release](https://img.shields.io/badge/Version-v1.0.0-success?style=flat-square) ![Windows 11](https://img.shields.io/badge/OS-Windows_11-0078D4?style=flat-square) |
-| 🛡️ **[Security-Audit-System-Repair-Studio](https://github.com/2civics/Security-Audit-System-Repair-Studio)** | Comprehensive system security auditing, component inspection, and automated system repair toolkit. | ![Audit](https://img.shields.io/badge/Tool-Security_Audit-red?style=flat-square) ![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=flat-square) |
-| 🔗 **[Shortcut-Studio](https://github.com/2civics/Shortcut-Studio)** | Desktop shortcut creation, inspection, repair, and management utility with full GUI control. | ![Release](https://img.shields.io/badge/Release-v1.0.0-informational?style=flat-square) |
-| 📡 **[ReleasePulse](https://github.com/2civics/ReleasePulse)** | Release tracking, version monitoring, and automation notification tool for developers. | ![DevOps](https://img.shields.io/badge/DevOps-Tooling-blueviolet?style=flat-square) |
-| 🧹 **[Organize-Downloads](https://github.com/2civics/Organize-Downloads)** | Automated, rule-based Downloads folder sorting and maintenance script. | ![Automation](https://img.shields.io/badge/Automation-PowerShell-0078D4?style=flat-square) |
-| 🩺 **[System-Health-Check](https://github.com/2civics/System-Health-Check)** | Automated Windows diagnostic health check script capturing critical OS metrics. | ![Status](https://img.shields.io/badge/Category-Diagnostics-blue?style=flat-square) |
-| ⚙️ **[Component-Store-Maintenance](https://github.com/2civics/Component-Store-Maintenance)** | Automated DISM and WinSxS Component Store cleanup and maintenance utility. | ![Maintenance](https://img.shields.io/badge/Utility-DISM-0078D4?style=flat-square) |
+| 📦 **[PSGallery Manager](https://github.com/2civics/PSGallery-Manager)** | Fluent UI PowerShell WPF app for searching, installing, and managing PowerShell Gallery packages. | [![Release](https://img.shields.io/github/v/release/2civics/PSGallery-Manager?style=flat-square&logo=github&label=Release&color=0078D4)](https://github.com/2civics/PSGallery-Manager/releases/latest) [![PSGallery](https://img.shields.io/powershellgallery/v/PSGallery-Manager?style=flat-square&label=PSGallery&color=5391FE)](https://www.powershellgallery.com/packages/PSGallery-Manager) |
+| 🛠️ **[Windows Fix Studio](https://github.com/2civics/Windows-Fix-Studio)** | Windows Diagnostic and Repair Studio compiling essential OS repair tools into one interface. | [![Release](https://img.shields.io/github/v/release/2civics/Windows-Fix-Studio?style=flat-square&logo=github&label=Release&color=0078D4)](https://github.com/2civics/Windows-Fix-Studio/releases/latest) [![PSGallery](https://img.shields.io/powershellgallery/v/WindowsFixStudio?style=flat-square&label=PSGallery&color=5391FE)](https://www.powershellgallery.com/packages/WindowsFixStudio) |
+| 🛡️ **[Security Audit & System Repair Studio](https://github.com/2civics/Security-Audit-System-Repair-Studio)** | System security auditing, component inspection, and automated Windows repair toolkit. | [![Release](https://img.shields.io/github/v/release/2civics/Security-Audit-System-Repair-Studio?style=flat-square&logo=github&label=Release&color=0078D4)](https://github.com/2civics/Security-Audit-System-Repair-Studio/releases/latest) [![PSGallery](https://img.shields.io/powershellgallery/v/Invoke-Win11SecurityAuditAndRepair?style=flat-square&label=PSGallery&color=5391FE)](https://www.powershellgallery.com/packages/Invoke-Win11SecurityAuditAndRepair) |
+| 🔗 **[Shortcut Studio](https://github.com/2civics/Shortcut-Studio)** | Desktop shortcut creation, inspection, repair, and management utility with a docked GUI layout. | [![Release](https://img.shields.io/github/v/release/2civics/Shortcut-Studio?style=flat-square&logo=github&label=Release&color=0078D4)](https://github.com/2civics/Shortcut-Studio/releases/latest) [![PSGallery](https://img.shields.io/powershellgallery/v/Shortcut-Studio?style=flat-square&label=PSGallery&color=5391FE)](https://www.powershellgallery.com/packages/Shortcut-Studio) |
+| 🖥️ **[PowerShell Desktop Shortcut Creator](https://github.com/2civics/PowerShell-Desktop-Shortcut-Creator)** | Standalone WPF utility for generating custom PowerShell 5.1/7.x desktop shortcuts with icon picking and hidden window support. | [![Release](https://img.shields.io/github/v/release/2civics/PowerShell-Desktop-Shortcut-Creator?style=flat-square&logo=github&label=Release&color=0078D4)](https://github.com/2civics/PowerShell-Desktop-Shortcut-Creator/releases/latest) [![PSGallery](https://img.shields.io/powershellgallery/v/create_desktop_shortcut?style=flat-square&label=PSGallery&color=5391FE)](https://www.powershellgallery.com/packages/create_desktop_shortcut) |
+| 📡 **[ReleasePulse](https://github.com/2civics/ReleasePulse)** | Release tracking, asset monitoring, and version status dashboard for GitHub and PSGallery. | [![Release](https://img.shields.io/github/v/release/2civics/ReleasePulse?style=flat-square&logo=github&label=Release&color=0078D4)](https://github.com/2civics/ReleasePulse/releases/latest) [![PSGallery](https://img.shields.io/powershellgallery/v/ReleasePulse?style=flat-square&label=PSGallery&color=5391FE)](https://www.powershellgallery.com/packages/ReleasePulse) |
+| 🩺 **[System Health Check](https://github.com/2civics/System-Health-Check)** | Windows WPF diagnostic health check utility capturing critical OS, hardware, and stability metrics. | [![Release](https://img.shields.io/github/v/release/2civics/System-Health-Check?style=flat-square&logo=github&label=Release&color=0078D4)](https://github.com/2civics/System-Health-Check/releases/latest) [![PSGallery](https://img.shields.io/powershellgallery/v/SystemHealthCheck?style=flat-square&label=PSGallery&color=5391FE)](https://www.powershellgallery.com/packages/SystemHealthCheck) |
+| ⚙️ **[Component Store Maintenance](https://github.com/2civics/Component-Store-Maintenance)** | One-click DISM, SFC, and WinSxS Component Store corruption repair and cleanup GUI. | [![Release](https://img.shields.io/github/v/release/2civics/Component-Store-Maintenance?style=flat-square&logo=github&label=Release&color=0078D4)](https://github.com/2civics/Component-Store-Maintenance/releases/latest) [![PSGallery](https://img.shields.io/powershellgallery/v/Repair-WindowsComponentStore?style=flat-square&label=PSGallery&color=5391FE)](https://www.powershellgallery.com/packages/Repair-WindowsComponentStore) |
+| 🧹 **[Organize Downloads](https://github.com/2civics/Organize-Downloads)** | Automated, rule-based Downloads folder sorting and cleanup utility. | [![Release](https://img.shields.io/github/v/release/2civics/Organize-Downloads?style=flat-square&logo=github&label=Release&color=0078D4)](https://github.com/2civics/Organize-Downloads/releases/latest) [![PSGallery](https://img.shields.io/powershellgallery/v/organize_downloads?style=flat-square&label=PSGallery&color=5391FE)](https://www.powershellgallery.com/packages/organize_downloads) |
 
 ---
 
 ### 🌐 Network & Router Tools
 
-* 📊 **[Router-DNS-Dashboard](https://github.com/2civics/Router-DNS-Dashboard)** — Real-time router status and DNS query monitoring dashboard.
-* 🔍 **[AsusNatView](https://github.com/2civics/AsusNatView)** — ASUS router NAT connection viewer and session inspector.
-* 🐕 **[Asus-DNS-Watchdog](https://github.com/2civics/Asus-DNS-Watchdog)** — Automated DNS health monitoring and alerting script for ASUS network gear.
+| Project | Description | Releases & Packages |
+| :--- | :--- | :--- |
+| 📊 **[Router DNS Dashboard](https://github.com/2civics/Router-DNS-Dashboard)** | SSH-based router dashboard monitoring DNS caching, upstream lookups, WireGuard VPN, and firewall rules. | [![Release](https://img.shields.io/github/v/release/2civics/Router-DNS-Dashboard?style=flat-square&logo=github&label=Release&color=0078D4)](https://github.com/2civics/Router-DNS-Dashboard/releases/latest) [![PSGallery](https://img.shields.io/powershellgallery/v/Router_DNSDashboard?style=flat-square&label=PSGallery&color=5391FE)](https://www.powershellgallery.com/packages/Router_DNSDashboard) |
+| 🔍 **[AsusNatView](https://github.com/2civics/AsusNatView)** | Lightweight, read-only Windows WPF GUI for inspecting live NAT connections on ASUS routers. | [![Release](https://img.shields.io/github/v/release/2civics/AsusNatView?style=flat-square&logo=github&label=Release&color=0078D4)](https://github.com/2civics/AsusNatView/releases/latest) [![PSGallery](https://img.shields.io/powershellgallery/v/AsusNatView?style=flat-square&label=PSGallery&color=5391FE)](https://www.powershellgallery.com/packages/AsusNatView) |
+| 🐕 **[Asus DNS Watchdog](https://github.com/2civics/Asus-DNS-Watchdog)** | Dark-mode Windows WPF GUI to audit, deploy, and self-heal a Port 53 DNS redirect watchdog on ASUS routers. | [![Release](https://img.shields.io/github/v/release/2civics/Asus-DNS-Watchdog?style=flat-square&logo=github&label=Release&color=0078D4)](https://github.com/2civics/Asus-DNS-Watchdog/releases/latest) [![PSGallery](https://img.shields.io/powershellgallery/v/Asus_DNS_Watchdog?style=flat-square&label=PSGallery&color=5391FE)](https://www.powershellgallery.com/packages/Asus_DNS_Watchdog) |
 
 ---
 
 ### 💾 WareSoft Software Archive
 
-* 🏛️ **[WareSoft-Software-Archive](https://github.com/2civics/WareSoft-Software-Archive)**  
-  An archive containing original, digitally-signed releases from WareSoft Software (2003–2015), including classic utilities like *XP Smoker Pro*, *7 Smoker Pro*, *Registry Smoker*, *XP TCP/IP Repair*, *Bad Shortcut Killer*, *RefreshPC*, and *WareSoft Sudoku*.
+| Project | Description | Releases & Archive |
+| :--- | :--- | :--- |
+| 🏛️ **[WareSoft Software Archive](https://github.com/2civics/WareSoft-Software-Archive)** | Original digitally-signed releases from WareSoft Software (2003–2015), including *XP Smoker Pro*, *7 Smoker Pro*, *Registry Smoker*, *XP TCP/IP Repair*, *Bad Shortcut Killer*, *RefreshPC*, and *WareSoft Sudoku*. | [![Release](https://img.shields.io/github/v/release/2civics/WareSoft-Software-Archive?style=flat-square&logo=github&label=Release&color=0078D4)](https://github.com/2civics/WareSoft-Software-Archive/releases/latest) [![Installers](https://img.shields.io/badge/Archive-10_Signed_Installers-2ea44f?style=flat-square)](https://github.com/2civics/WareSoft-Software-Archive) |
 
 ---
 
-### 🛠️ Tech Stack & Ecosystem
+### 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge" alt="PowerShell">
-  <img src="https://img.shields.io/badge/Windows_11_Pro-0078D4?style=for-the-badge" alt="Windows 11">
-  <img src="https://img.shields.io/badge/PowerShell_Gallery-0078D4?style=for-the-badge" alt="PowerShell Gallery">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" alt="VS Code">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
+  <a href="https://github.com/2civics?tab=repositories">
+    <img src="https://img.shields.io/badge/PowerShell_5.1_%26_7.x-5391FE?style=for-the-badge" alt="PowerShell">
+  </a>
+  <a href="https://github.com/2civics?tab=repositories">
+    <img src="https://img.shields.io/badge/Windows_10_%26_11_WPF-0078D4?style=for-the-badge" alt="Windows WPF">
+  </a>
+  <a href="https://github.com/2civics?tab=repositories">
+    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  </a>
+  <a href="https://github.com/2civics?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
 </p>
-
----
-
-### 🤝 Connect With Me
-
-* 🚀 **PowerShell Gallery:** [@waresoft](https://www.powershellgallery.com/profiles/waresoft)
-* 🐦 **X (Twitter):** [@2civicswaresoft](https://x.com/2civicswaresoft)
-* 💻 **GitHub:** [@2civics](https://github.com/2civics)
