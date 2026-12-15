@@ -49,7 +49,7 @@ I am a veteran developer and automation builder focused on **Windows PowerShell 
 | Project | Description | Releases & Packages |
 | :--- | :--- | :--- |
 | 📊 **[Router DNS Dashboard](https://github.com/2civics/Router-DNS-Dashboard)** | SSH-based router dashboard monitoring DNS caching, upstream lookups, WireGuard VPN, and firewall rules. | [![Release](https://img.shields.io/github/v/release/2civics/Router-DNS-Dashboard?style=flat-square&logo=github&label=Release&color=0078D4)](https://github.com/2civics/Router-DNS-Dashboard/releases/latest) [![PSGallery](https://img.shields.io/powershellgallery/v/Router_DNSDashboard?style=flat-square&label=PSGallery&color=5391FE)](https://www.powershellgallery.com/packages/Router_DNSDashboard) |
-| 🔍 **[AsusNatView](https://github.com/2civics/AsusNatView)** | Lightweight, read-only Windows WPF GUI for inspecting live NAT connections on ASUS routers. | [![Release](https://img.shields.io/github/v/release/2civics/AsusNatView?style=flat-square&logo=github&label=Release&color=0078D4)](https://github.com/2civics/AsusNatView/releases/latest) [![PSGallery](https://img.shields.io/powershellgallery/v/AsusNatView?style=flat-square&label=PSGallery&color=5391FE)](https://www.powershellgallery.com/packages/AsusNatView) |
+| 🔍 **[Asus Nat View](https://github.com/2civics/Asus-Nat-View)** | Lightweight, read-only Windows WPF GUI for inspecting live NAT connections on ASUS routers. | [![Release](https://img.shields.io/github/v/release/2civics/Asus-Nat-View?style=flat-square&logo=github&label=Release&color=0078D4)](https://github.com/2civics/Asus-Nat-View/releases/latest) [![PSGallery](https://img.shields.io/powershellgallery/v/AsusNatView?style=flat-square&label=PSGallery&color=5391FE)](https://www.powershellgallery.com/packages/AsusNatView) |
 | 🐕 **[Asus DNS Watchdog](https://github.com/2civics/Asus-DNS-Watchdog)** | Dark-mode Windows WPF GUI to audit, deploy, and self-heal a Port 53 DNS redirect watchdog on ASUS routers. | [![Release](https://img.shields.io/github/v/release/2civics/Asus-DNS-Watchdog?style=flat-square&logo=github&label=Release&color=0078D4)](https://github.com/2civics/Asus-DNS-Watchdog/releases/latest) [![PSGallery](https://img.shields.io/powershellgallery/v/Asus_DNS_Watchdog?style=flat-square&label=PSGallery&color=5391FE)](https://www.powershellgallery.com/packages/Asus_DNS_Watchdog) |
 
 ---
@@ -78,3 +78,10 @@ I am a veteran developer and automation builder focused on **Windows PowerShell 
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
+---
+
+### 🤝 Connect With Me
+
+* 🚀 **PowerShell Gallery:** [@waresoft](https://www.powershellgallery.com/profiles/waresoft)
+* 🐦 **X (Twitter):** [@2civicswaresoft](https://x.com/2civicswaresoft)
+* 💻 **GitHub:** [@2civics](https://github.com/2civics)
