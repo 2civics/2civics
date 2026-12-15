@@ -78,10 +78,4 @@ I am a veteran developer and automation builder focused on **Windows PowerShell 
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
----
 
-### 🤝 Connect With Me
-
-* 🚀 **PowerShell Gallery:** [@waresoft](https://www.powershellgallery.com/profiles/waresoft)
-* 🐦 **X (Twitter):** [@2civicswaresoft](https://x.com/2civicswaresoft)
-* 💻 **GitHub:** [@2civics](https://github.com/2civics)
